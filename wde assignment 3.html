@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Portal</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f5f5f5;color:#222;}
+header{background:#007bff;color:white;padding:20px;text-align:center;}
+
+nav{background:#0b5ed7;padding:12px;display:flex;justify-content:center;gap:25px;}
+nav a{color:white;text-decoration:none;font-weight:bold;}
+nav a:hover{color:yellow;}
+
+section{padding:40px;text-align:center;border-bottom:1px solid #ddd;}
+h2{margin-bottom:15px;font-size:26px;color:#0b5ed7;}
+
+.products-container{
+display:flex;justify-content:center;flex-wrap:wrap;gap:20px;margin-top:20px;
+}
+.card{
+width:250px;background:white;padding:15px;border-radius:8px;
+box-shadow:0 0 8px rgba(0,0,0,0.1);text-align:center;
+}
+.card img{width:100%;height:180px;border-radius:8px;object-fit:cover;}
+.card h3{margin:10px 0;}
+.card button{padding:10px 20px;background:#0b5ed7;color:white;border:none;border-radius:5px;cursor:pointer;}
+button:hover{background:#004aad;}
+
+.list-box{background:white;padding:12px;margin:10px auto;width:50%;border-radius:6px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);}
+
+input,textarea{
+padding:10px;margin:8px;width:260px;border:1px solid #aaa;border-radius:5px;
+}
+
+footer{text-align:center;padding:15px;background:#222;color:white;}
+</style>
+</head>
+<body>
+
+<header><h1>Online Shopping E-Commerce Portal</h1></header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#orders">Orders</a>
+<a href="#wishlist">Wishlist</a>
+<a href="#reviews">Reviews</a>
+<a href="#care">Customer Care</a>
+<a href="#report">Report</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="#login">Login/Register</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+<h2>Welcome to Our Online Store</h2>
+<p>Shop trending electronics, fashion & accessories</p>
+</section>
+
+<!-- PRODUCTS WITH GOOGLE IMAGES -->
+<section id="products">
+<h2>Product Items</h2>
+
+<div class="products-container">
+
+<div class="card">
+<img src="data:image/jpeg;base64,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" alt="">
+<h3>Smartphone</h3>
+<p>₹15,999</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://img.freepik.com/free-vector/smart-watch-realistic-image-black_1284-11873.jpg?semt=ais_incoming&w=740&q=80" alt="">
+<h3>Smart Watch</h3>
+<p>₹4,999</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Rockerz_650_pp_renders_main_banner.124.png?v=1740735495" alt="">
+<h3>Headphones</h3>
+<p>₹999</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://www.livemint.com/lm-img/img/2025/02/21/600x338/best_laptop_under_Rs_30000_1740122015828_1740122045813.jpg" alt="">
+<h3>Laptop</h3>
+<p>₹45,999</p>
+<button>Add to Cart</button>
+</div>
+</div>
+</section>
+
+<!-- ORDERS -->
+<section id="orders">
+<h2>Your Orders</h2>
+<div class="list-box">Smartwatch — Delivered</div>
+<div class="list-box">Gaming Laptop — In Transit</div>
+</section>
+
+<!-- WISHLIST -->
+<section id="wishlist">
+<h2>Your Wishlist</h2>
+<div class="list-box">DSLR Camera Canon EOS</div>
+<div class="list-box">Bluetooth Bass Speaker</div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+<h2>Comments & Reviews</h2>
+<p>⭐⭐⭐⭐⭐ Excellent Quality!</p>
+<textarea placeholder="Write your review..."></textarea><br>
+<button>Submit</button>
+</section>
+
+<!-- CUSTOMER CARE -->
+<section id="care">
+<h2>Customer Care Support</h2>
+<p>📞 1800-233-9000</p>
+<p>📩 support@shopping.com</p>
+</section>
+
+<!-- REPORT -->
+<section id="report">
+<h2>Report an Issue</h2>
+<textarea placeholder="Describe your issue..."></textarea><br>
+<button>Submit Report</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p>Best Online Shopping Experience with Fast Delivery</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: contact@shopping.com</p>
+<p>Location: Chennai, India</p>
+</section>
+
+<!-- LOGIN & REGISTER -->
+<section id="login">
+<h2>Login</h2>
+<form onsubmit="return validateLogin()">
+<input type="email" id="logEmail" placeholder="Enter Email" required><br>
+<input type="password" id="logPass" placeholder="Enter Password" minlength="6" required><br>
+<button type="submit">Login</button>
+</form>
+
+<br><hr><br>
+
+<h2>User Registration</h2>
+<form onsubmit="return validateRegister()">
+<input type="text" id="name" placeholder="Full Name" required><br>
+<input type="email" id="email" placeholder="Email Address" required><br>
+<input type="text" id="phone" placeholder="Phone Number" minlength="10" maxlength="10" required><br>
+<input type="password" id="pass" placeholder="Password" minlength="6" required><br>
+<button type="submit">Register</button>
+</form>
+</section>
+
+<script>
+function validateLogin(){
+alert("Login Successful!");
+return true;
+}
+function validateRegister(){
+alert("Registration Successful!");
+return true;
+}
+</script>
+
+<footer>
+<p>© 2025 E-Commerce Portal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
